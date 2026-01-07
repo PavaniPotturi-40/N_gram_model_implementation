@@ -34,7 +34,8 @@ if __name__ == "__main__":
     model = build_ngram_model(words, n=5)
 
     start_words = ["once", "upon", "a", "midnight"]
-    output = generate_text(model, start_words, length=60)
+    output = generate_text(model, start_words, length=5)
 
     print("\nGenerated Text:\n")
     print(output)
+
